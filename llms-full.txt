@@ -1541,7 +1541,7 @@ After acceptance, Google Analytics may use first-party cookies. Withdrawing cons
 
 
 ## Advertising and personal information
-This integration keeps advertising storage, advertising user data and ad personalization denied. The site does not send a custom user ID or use enhanced conversions.
+This integration keeps advertising storage, advertising user data and ad personalization denied. The site does not send a custom user ID or use enhanced conversions. After you accept analytics, approved UTM campaign labels may be included with the first measured page view to understand referral campaigns. Pending labels are held in page memory only, cleared if you decline, and are not saved in browser storage.
 
 Contact links open your email application or an external professional profile. Any message you choose to send is handled through that service and is separate from the site’s analytics events.
 
