@@ -1,6 +1,6 @@
 # Ashish Makwana
 
-> Ashish Makwana is Co-Founder & CTO of Whitestork Software in Ahmedabad, India. Building SaaS platforms, cloud infrastructure and AI products with 10+ years of engineering experience.
+> Ashish Makwana, Co-Founder & CTO in Ahmedabad. Building SaaS platforms, cloud systems and AI products at Whitestork Software.
 
 Canonical website: https://ashishmakwana.com/
 
@@ -239,15 +239,15 @@ Sponsor usage reporting should be separated from clinical notes and messages. As
 - [Work with Ashish Makwana — SaaS, cloud & AI](https://ashishmakwana.com/work-with-me/): Discuss a SaaS product, AI integration, cloud architecture or engineering challenge with Ashish Makwana, Co-Founder and CTO at Whitestork Software.
 - [Contact Ashish Makwana — project enquiries](https://ashishmakwana.com/contact/): Contact Ashish Makwana in Ahmedabad, India, about SaaS development, cloud systems, AI integration or technical collaboration through email or LinkedIn.
 - [Expertise — SaaS, AI, cloud & engineering leadership](https://ashishmakwana.com/expertise/): Explore Ashish Makwana’s expertise in SaaS architecture, applied AI, cloud infrastructure and technical leadership, with practical considerations for product teams.
-- [SaaS architecture — Ashish Makwana](https://ashishmakwana.com/expertise/saas-architecture/): SaaS architecture with Ashish Makwana: product boundaries, multi-tenancy, APIs and practical delivery planning using Node.js, TypeScript and cloud infrastructure.
-- [AI integration — Ashish Makwana](https://ashishmakwana.com/expertise/ai-integration/): Explore Ashish Makwana’s approach to AI integration: LLM applications, retrieval-augmented generation, AI agents, evaluation and product workflow design.
-- [Cloud infrastructure — Ashish Makwana](https://ashishmakwana.com/expertise/cloud-infrastructure/): Cloud infrastructure and delivery planning with Ashish Makwana: AWS, Docker, Kubernetes, CI/CD and clear operational ownership for SaaS product teams.
-- [Engineering leadership — Ashish Makwana](https://ashishmakwana.com/expertise/engineering-leadership/): Ashish Makwana’s approach to engineering leadership: technical strategy, mentoring, hiring, cross-functional collaboration and practical product delivery.
+- [SaaS Architecture: Multi-Tenancy, APIs & Product Boundaries](https://ashishmakwana.com/expertise/saas-architecture/): SaaS architecture with Ashish Makwana: product boundaries, multi-tenancy, APIs and practical delivery planning using Node.js, TypeScript and cloud infrastructure.
+- [AI Integration for SaaS: LLMs, RAG & Agents](https://ashishmakwana.com/expertise/ai-integration/): Explore Ashish Makwana’s approach to AI integration: LLM applications, retrieval-augmented generation, AI agents, evaluation and product workflow design.
+- [Cloud Infrastructure for SaaS: AWS & CI/CD](https://ashishmakwana.com/expertise/cloud-infrastructure/): Cloud infrastructure and delivery planning with Ashish Makwana: AWS, Docker, Kubernetes, CI/CD and clear operational ownership for SaaS product teams.
+- [Engineering Leadership: Technical Strategy & Team Ownership](https://ashishmakwana.com/expertise/engineering-leadership/): Ashish Makwana’s approach to engineering leadership: technical strategy, mentoring, hiring, cross-functional collaboration and practical product delivery.
 - [Selected work — Whitestork Software case studies](https://ashishmakwana.com/case-studies/): Explore selected Whitestork Software products across AI travel, sports booking, wellness and commerce, with product context and links to the company case studies.
-- [Negotio AI — product overview & engineering context](https://ashishmakwana.com/case-studies/negotio-ai/): A product overview of Negotio AI from Whitestork Software: automated bookings, itinerary building and personalised travel recommendations.
-- [PlayPal — product overview & engineering context](https://ashishmakwana.com/case-studies/playpal/): A product overview of PlayPal from Whitestork Software: sports facility booking, real-time availability, venue management and an in-app community.
-- [BreathState — product overview & engineering context](https://ashishmakwana.com/case-studies/breathstate/): Explore BreathState, a Whitestork Software portfolio product for guided breathwork, mood check-ins and progress tracking across mobile and Apple Watch.
-- [Pixies Garden — product overview & engineering context](https://ashishmakwana.com/case-studies/pixies-garden/): Explore the Pixies Garden company portfolio summary: e-commerce growth across Shopify, Amazon and Walmart with SEO, advertising, automation and reporting.
+- [Negotio AI: Travel Planning & Booking Workflows](https://ashishmakwana.com/case-studies/negotio-ai/): A product overview of Negotio AI from Whitestork Software: automated bookings, itinerary building and personalised travel recommendations.
+- [PlayPal: Sports Facility Booking & Venue Management](https://ashishmakwana.com/case-studies/playpal/): A product overview of PlayPal from Whitestork Software: sports facility booking, real-time availability, venue management and an in-app community.
+- [BreathState: Breathwork Apps for Mobile & Apple Watch](https://ashishmakwana.com/case-studies/breathstate/): Explore BreathState, a Whitestork Software portfolio product for guided breathwork, mood check-ins and progress tracking across mobile and Apple Watch.
+- [Pixies Garden: Shopify & Marketplace Commerce](https://ashishmakwana.com/case-studies/pixies-garden/): Explore the Pixies Garden company portfolio summary: e-commerce growth across Shopify, Amazon and Walmart with SEO, advertising, automation and reporting.
 - [Engineering Guides: SaaS Architecture & Static Publishing](https://ashishmakwana.com/guides/): Practical field guides for planning a SaaS platform and publishing with Next.js. Worked examples, decision tables, AI boundaries and release checklists.
 - [SaaS Architecture Planning: Tenancy, AI & Launch Readiness](https://ashishmakwana.com/guides/saas-architecture-planning/): Plan a SaaS platform with tenant isolation, AI access boundaries, cost controls and a testable first release. Includes decision tables and a worked example.
 - [Next.js Static Publishing: GitHub Pages, SEO & AI Discovery](https://ashishmakwana.com/guides/static-publishing/): Build a reliable Next.js publishing workflow for GitHub Pages: route generation, metadata, AI discovery, release checks, deployment boundaries and rollback.
@@ -433,7 +433,7 @@ A technology choice is useful when it resolves a specific constraint. The questi
 
 Canonical URL: https://ashishmakwana.com/expertise/saas-architecture/
 
-# SaaS architecture — Ashish Makwana
+# SaaS Architecture: Multi-Tenancy, APIs & Product Boundaries
 
 SaaS architecture with Ashish Makwana: product boundaries, multi-tenancy, APIs and practical delivery planning using Node.js, TypeScript and cloud infrastructure.
 
@@ -474,10 +474,11 @@ A useful planning artifact is a small set of user journeys plus a tenant-and-per
 - [Plan a SaaS architecture](https://ashishmakwana.com/guides/saas-architecture-planning/): Map users, tenant boundaries and the decisions to record.
 - [Architecture decision template](https://ashishmakwana.com/resources/architecture-decision-template/): Capture alternatives, consequences and a review trigger.
 - [All expertise](https://ashishmakwana.com/expertise/): Architecture, AI, cloud and leadership.
+- [Explore PlayPal](https://ashishmakwana.com/case-studies/playpal/): Company-reported context for a sports booking and availability platform.
 
 Canonical URL: https://ashishmakwana.com/expertise/ai-integration/
 
-# AI integration — Ashish Makwana
+# AI Integration for SaaS: LLMs, RAG & Agents
 
 Explore Ashish Makwana’s approach to AI integration: LLM applications, retrieval-augmented generation, AI agents, evaluation and product workflow design.
 
@@ -517,10 +518,11 @@ Compare the proposed experience with the current search workflow. The evaluation
 - [Discuss your technical challenge](https://ashishmakwana.com/work-with-me/): A practical starting point for a product conversation.
 - [Related reading](https://ashishmakwana.com/case-studies/negotio-ai/): Explore the background and connected work.
 - [All expertise](https://ashishmakwana.com/expertise/): Architecture, AI, cloud and leadership.
+- [Plan the surrounding SaaS system](https://ashishmakwana.com/guides/saas-architecture-planning/): Connect AI retrieval permissions, tenant boundaries and evaluation to a release.
 
 Canonical URL: https://ashishmakwana.com/expertise/cloud-infrastructure/
 
-# Cloud infrastructure — Ashish Makwana
+# Cloud Infrastructure for SaaS: AWS & CI/CD
 
 Cloud infrastructure and delivery planning with Ashish Makwana: AWS, Docker, Kubernetes, CI/CD and clear operational ownership for SaaS product teams.
 
@@ -558,10 +560,11 @@ This exercise turns an abstract recovery plan into a concrete list of prerequisi
 - [Discuss your technical challenge](https://ashishmakwana.com/work-with-me/): A practical starting point for a product conversation.
 - [Static publishing guide](https://ashishmakwana.com/guides/static-publishing/): A small, concrete example of a build-and-release workflow.
 - [All expertise](https://ashishmakwana.com/expertise/): Architecture, AI, cloud and leadership.
+- [Plan operational boundaries](https://ashishmakwana.com/guides/saas-architecture-planning/): Consider shared-resource costs, failure modes and launch readiness.
 
 Canonical URL: https://ashishmakwana.com/expertise/engineering-leadership/
 
-# Engineering leadership — Ashish Makwana
+# Engineering Leadership: Technical Strategy & Team Ownership
 
 Ashish Makwana’s approach to engineering leadership: technical strategy, mentoring, hiring, cross-functional collaboration and practical product delivery.
 
@@ -603,6 +606,7 @@ The roles in my career timeline span full-stack development at WebOccult, senior
 - [Discuss your technical challenge](https://ashishmakwana.com/work-with-me/): A practical starting point for a product conversation.
 - [Architecture decision template](https://ashishmakwana.com/resources/architecture-decision-template/): Make a technical agreement clear enough to revisit.
 - [All expertise](https://ashishmakwana.com/expertise/): Architecture, AI, cloud and leadership.
+- [Turn planning into a release gate](https://ashishmakwana.com/guides/saas-architecture-planning/): Use a worked scenario to align the team before launch.
 
 Canonical URL: https://ashishmakwana.com/case-studies/
 
@@ -628,7 +632,7 @@ Ashish is Co-Founder and CTO of Whitestork Software. The pages below describe co
 
 Canonical URL: https://ashishmakwana.com/case-studies/negotio-ai/
 
-# Negotio AI — product overview & engineering context
+# Negotio AI: Travel Planning & Booking Workflows
 
 A product overview of Negotio AI from Whitestork Software: automated bookings, itinerary building and personalised travel recommendations.
 
@@ -667,10 +671,11 @@ Source: [Whitestork Software: Negotio AI case study](https://whitestorksoft.com/
 - [All selected work](https://ashishmakwana.com/case-studies/): Browse the company portfolio summaries.
 - [Discuss a similar product](https://ashishmakwana.com/work-with-me/): Start with your users, constraints and product goal.
 - [Public project profile](https://github.com/makwana-ashish): Source for the additional portfolio context above.
+- [Plan a related product](https://ashishmakwana.com/guides/saas-architecture-planning/): Use a separate illustrative framework to review boundaries and launch decisions.
 
 Canonical URL: https://ashishmakwana.com/case-studies/playpal/
 
-# PlayPal — product overview & engineering context
+# PlayPal: Sports Facility Booking & Venue Management
 
 A product overview of PlayPal from Whitestork Software: sports facility booking, real-time availability, venue management and an in-app community.
 
@@ -704,10 +709,11 @@ Source: [Whitestork Software: PlayPal case study](https://whitestorksoft.com/cas
 - [All selected work](https://ashishmakwana.com/case-studies/): Browse the company portfolio summaries.
 - [Discuss a similar product](https://ashishmakwana.com/work-with-me/): Start with your users, constraints and product goal.
 - [Public project profile](https://github.com/makwana-ashish): Source for the additional portfolio context above.
+- [Plan a related product](https://ashishmakwana.com/guides/saas-architecture-planning/): Use a separate illustrative framework to review boundaries and launch decisions.
 
 Canonical URL: https://ashishmakwana.com/case-studies/breathstate/
 
-# BreathState — product overview & engineering context
+# BreathState: Breathwork Apps for Mobile & Apple Watch
 
 Explore BreathState, a Whitestork Software portfolio product for guided breathwork, mood check-ins and progress tracking across mobile and Apple Watch.
 
@@ -742,10 +748,11 @@ Source: [Whitestork Software: BreathState case study](https://whitestorksoft.com
 - [Explore cloud infrastructure](https://ashishmakwana.com/expertise/cloud-infrastructure/): Explore the approach to connected engineering questions.
 - [All selected work](https://ashishmakwana.com/case-studies/): Browse the company portfolio summaries.
 - [Discuss a similar product](https://ashishmakwana.com/work-with-me/): Start with your users, constraints and product goal.
+- [Plan a related product](https://ashishmakwana.com/guides/saas-architecture-planning/): Use a separate illustrative framework to review boundaries and launch decisions.
 
 Canonical URL: https://ashishmakwana.com/case-studies/pixies-garden/
 
-# Pixies Garden — product overview & engineering context
+# Pixies Garden: Shopify & Marketplace Commerce
 
 Explore the Pixies Garden company portfolio summary: e-commerce growth across Shopify, Amazon and Walmart with SEO, advertising, automation and reporting.
 
@@ -779,6 +786,7 @@ Source: [Whitestork Software: Pixies Garden case study](https://whitestorksoft.c
 - [All selected work](https://ashishmakwana.com/case-studies/): Browse the company portfolio summaries.
 - [Discuss a similar product](https://ashishmakwana.com/work-with-me/): Start with your users, constraints and product goal.
 - [Public project profile](https://github.com/makwana-ashish): Source for the additional portfolio context above.
+- [Plan a related product](https://ashishmakwana.com/guides/saas-architecture-planning/): Use a separate illustrative framework to review boundaries and launch decisions.
 
 Canonical URL: https://ashishmakwana.com/guides/
 
@@ -1214,6 +1222,8 @@ Reusable resources from Ashish Makwana: an architecture decision template and a 
 ## Overview
 These original text resources provide starting structures for engineering decisions and technical publishing. Adapt the questions to your project instead of treating them as a universal process.
 
+## Choose the artifact you need
+Use the architecture decision record when a technical choice needs a shared rationale, an owner and a condition for review. Use the publishing checklist when an article is ready for its editorial and release checks. Each resource has a plain-text download you can adapt; the linked guides show how the questions fit into a larger workflow.
 
 
 
