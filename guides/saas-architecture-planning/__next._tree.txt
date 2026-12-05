@@ -1,4 +1,4 @@
-:HL["/_next/static/chunks/0ubg63jiwcfr2.css","style"]
+:HL["/_next/static/chunks/25zf2bf1cs9_0.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"path","t":"c","k":"guides/saas-architecture-planning","s":["blog"]},"h":131168,"c":"$Q2"}]]
-0:{"b":"im90lnC2ix5XhNS6NxXWf","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"rIEQCJnJLqN-TY1ccCdr5","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

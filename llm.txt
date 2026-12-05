@@ -8,7 +8,7 @@ Canonical website: https://ashishmakwana.com/
 - Role: Co-Founder & Chief Technology Officer, Whitestork Software
 - Location: Ahmedabad, Gujarat, India
 - Experience: 10+ years building production software
-- Email: ashishmkwn43@gmail.com
+- Email: ashish@whitestorksoft.com
 - [LinkedIn](https://www.linkedin.com/in/ashishhmakwana/)
 - [GitHub](https://github.com/makwana-ashish)
 - [Whitestork Software](https://www.whitestorksoft.com)

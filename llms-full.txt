@@ -8,7 +8,7 @@ Canonical website: https://ashishmakwana.com/
 - Role: Co-Founder & Chief Technology Officer, Whitestork Software
 - Location: Ahmedabad, Gujarat, India
 - Experience: 10+ years building production software
-- Email: ashishmkwn43@gmail.com
+- Email: ashish@whitestorksoft.com
 - [LinkedIn](https://www.linkedin.com/in/ashishhmakwana/)
 - [GitHub](https://github.com/makwana-ashish)
 - [Whitestork Software](https://www.whitestorksoft.com)
@@ -75,7 +75,7 @@ Ashish specialises in SaaS architecture, Node.js and TypeScript systems, AWS inf
 Before co-founding Whitestork Software in February 2024, Ashish was a Senior Lead Software Engineer at Velt (YC W22) and Corgee (Techstars ’22). He holds a B.Sc. in Information Technology from Shree Swami Vivekananda College.
 
 ### How can I discuss a project with Ashish?
-Email ashishmkwn43@gmail.com or connect on LinkedIn to discuss SaaS development, AI integration, cloud architecture or a technical collaboration.
+Email ashish@whitestorksoft.com or connect on LinkedIn to discuss SaaS development, AI integration, cloud architecture or a technical collaboration.
 
 ## Attribution
 Project descriptions refer to Whitestork Software company case studies, not a claim of sole authorship.
@@ -480,7 +480,7 @@ From November 2022 to July 2023, I worked as a Senior Lead Software Engineer at 
 ## Earlier engineering roles
 From February 2019 to October 2022, I worked as a Senior Lead Software Engineer at ScaleTech Solutions. Before that, I was a Full Stack Developer at WebOccult from December 2015 to February 2019.
 
-That timeline connects hands-on full-stack development with the senior engineering and CTO roles that followed.
+Those roles gave me hands-on experience across full-stack development before I moved into senior engineering and technical leadership.
 
 
 ## How I approach the work
@@ -522,7 +522,7 @@ Canonical URL: https://ashishmakwana.com/work-with-me/
 Discuss a SaaS product, AI integration, cloud architecture or engineering challenge with Ashish Makwana, Co-Founder and CTO at Whitestork Software.
 
 ## Overview
-Start a conversation about SaaS development, AI integration, cloud infrastructure or an engineering leadership challenge. Share your product context and the decision you need help with so we can discuss a suitable next step through Whitestork Software.
+Start a conversation about SaaS development, AI integration, cloud infrastructure or an engineering leadership challenge. Tell me what you’re building and the technical challenge you need to resolve. We can then discuss a practical next step through Whitestork Software.
 
 ## When it makes sense to talk
 You may be shaping a new SaaS product, untangling an existing platform or exploring where AI can improve an actual workflow. The starting point is the product problem and the team that needs to solve it.
@@ -538,10 +538,10 @@ The purpose of an early conversation is to identify the decision that is blockin
 - AI integration: what task should improve, and what examples would demonstrate acceptable quality?
 - Engineering team: who owns each decision, and where are dependencies slowing the next release?
 
-## A conversation before a commitment
+## From the first conversation to a plan
 First, describe the users, current system and desired change. We can then discuss the main constraints: timeline, budget range, data boundaries, existing team and dependencies.
 
-The next step depends on the scope. It may be a focused technical discussion or a product development engagement through Whitestork Software. Availability, deliverables and commercial terms are agreed directly; they are not fixed by this page.
+Once the requirements are clearer, we can discuss the scope, estimated effort and a suitable timeline. For product development through Whitestork Software, we’ll agree on the team, deliverables and my involvement before work begins.
 
 
 ## What to include in your first message
@@ -553,18 +553,18 @@ A short, specific note is enough to start. Avoid sending credentials or confiden
 - The technical question you want to resolve first.
 
 ## How to prepare without writing a long specification
-Bring a short product description and one concrete example of the problem. For an existing product, a high-level system diagram or a walkthrough of the current workflow can help. Share material you are comfortable discussing publicly until any confidentiality arrangements are agreed.
+Bring a short product description and one concrete example of the problem. For an existing product, a high-level system diagram or a walkthrough of the current workflow can help. Start with a high-level overview. Keep credentials and confidential customer information out of your first message.
 
-A useful outcome is agreement on the next question to answer, the information needed and who should be involved. Implementation scope follows from that context.
+We can use that first conversation to identify the main decision, any missing information and the people needed to move the work forward.
 
-## Do I need a complete specification before getting in touch?
-No. A short description of the problem, current system and intended users is a useful starting point. Scope can be discussed from there.
+## Do I need a complete specification?
+No. Tell me what you’re building, who it serves and the main challenge. A short overview is enough to start discussing the requirements and next steps.
 
-## Are pricing and availability listed here?
-No. Scope, availability, deliverables and commercial terms are discussed directly based on the engagement.
+## How do we discuss pricing and timelines?
+Share your product stage, priorities and target timeline. Once the requirements are clearer, we can discuss scope, estimated effort and availability.
 
-## Will I be working with Ashish or Whitestork Software?
-This is Ashish’s personal professional website. Product development enquiries can be discussed through Whitestork Software, where he is Co-Founder and CTO. The people involved and the scope are agreed for each engagement.
+## Will I work with you or the Whitestork team?
+I’m Co-Founder and CTO at Whitestork Software, where I lead product architecture and engineering teams. Product development engagements are delivered through Whitestork. Before work begins, we’ll agree on the scope, team and my involvement.
 
 
 
@@ -580,12 +580,12 @@ Canonical URL: https://ashishmakwana.com/contact/
 Contact Ashish Makwana in Ahmedabad, India, about SaaS development, cloud systems, AI integration or technical collaboration through email or LinkedIn.
 
 ## Overview
-Email ashishmkwn43@gmail.com or connect with Ashish Makwana on LinkedIn to discuss a product or technical collaboration. Ashish is based in Ahmedabad, Gujarat, India.
+Email ashish@whitestorksoft.com or connect with Ashish Makwana on LinkedIn to discuss a product or technical collaboration. Ashish is based in Ahmedabad, Gujarat, India.
 
 ## Give the conversation a useful starting point
 Tell me what you are building, the stage of the product and the main challenge. A little context helps us make the first conversation practical. Include a timeline if you have one.
 
-For company services and additional project examples, explore Whitestork Software. You can start directly by email or LinkedIn; no account or enquiry form is required.
+Email me or connect on LinkedIn to discuss your project. For product development services and more examples of our work, explore Whitestork Software.
 
 
 ## A short project enquiry you can adapt
@@ -596,7 +596,7 @@ I’m building [product] for [users]. We are at [idea, prototype, live product o
 - Include a budget range if you can share one.
 - A few sentences are enough to start.
 ## Where is Ashish based?
-Ashish is based in Ahmedabad, Gujarat, India. His existing portfolio describes work with clients in India, UAE, USA and Europe.
+I’m based in Ahmedabad, Gujarat, India, and work with clients across India, UAE, USA and Europe.
 
 ## Can I contact you about an early-stage idea?
 Yes. Describe the intended users and the problem you want to solve. A finished specification is not needed for an initial conversation.
@@ -604,7 +604,7 @@ Yes. Describe the intended users and the problem you want to solve. A finished s
 
 
 ## Related pages
-- [Email Ashish](mailto:ashishmkwn43@gmail.com): ashishmkwn43@gmail.com
+- [Email Ashish](mailto:ashish@whitestorksoft.com): ashish@whitestorksoft.com
 - [Connect on LinkedIn](https://www.linkedin.com/in/ashishhmakwana/): Professional background and conversations.
 - [GitHub](https://github.com/makwana-ashish): Code and engineering activity.
 - [Whitestork Software](https://www.whitestorksoft.com/): Company services and product case studies.
@@ -798,7 +798,7 @@ A practical discussion can identify the smallest shared release, its dependencie
 - Review signal: each team reports progress but the product outcome remains blocked.
 
 ## Experience behind the approach
-The roles in my career timeline span full-stack development at WebOccult, senior engineering at ScaleTech Solutions, Velt and Corgee, and company leadership at Whitestork Software. That is the context behind the emphasis on implementation, team ownership and delivery.
+I’ve worked across full-stack development at WebOccult, senior engineering at ScaleTech Solutions, Velt and Corgee, and company leadership at Whitestork Software. I bring that experience to architectural decisions, mentoring and helping teams take ownership of delivery.
 
 
 
@@ -1549,7 +1549,7 @@ Contact links open your email application or an external professional profile. A
 ## Manage your choice or contact me
 Use Analytics preferences in the footer to accept or decline optional measurement. You can also clear the site’s browser storage to remove the saved choice.
 
-For questions about this website or a request concerning information you have sent directly, email ashishmkwn43@gmail.com.
+For questions about this website or a request concerning information you have sent directly, email ashish@whitestorksoft.com.
 
 
 
