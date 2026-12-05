@@ -1,4 +1,5 @@
-User-agent: *
+User-Agent: *
 Allow: /
 
-Sitemap: https://makwana-ashish.github.io/sitemap.xml
+Host: https://ashishmakwana.com
+Sitemap: https://ashishmakwana.com/sitemap.xml

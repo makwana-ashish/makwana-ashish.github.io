@@ -1,0 +1,13 @@
+# Public hosting repository: generated website files only.
+/_backup/
+/nextjs-portfolio/
+/.agent/
+/.agents/
+/.claude/
+/AGENTS.md
+/_drafts/
+/node_modules/
+/.next/
+.env
+.env.*
+.DS_Store
