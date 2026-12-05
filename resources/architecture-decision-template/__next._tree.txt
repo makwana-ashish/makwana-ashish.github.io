@@ -1,4 +1,4 @@
-:HL["/_next/static/chunks/1ixaxlodghgn3.css","style"]
+:HL["/_next/static/chunks/10-l8v18qy4ar.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"path","t":"c","k":"resources/architecture-decision-template","s":["blog"]},"h":131168,"c":"$Q2"}]]
-0:{"b":"qwrYJK7gN8WGByK0ENh0B","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"KoFq9AbfSBgIqRYIvYJm0","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

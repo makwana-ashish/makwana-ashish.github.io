@@ -4,8 +4,8 @@
   "id": "/",
   "start_url": "/",
   "display": "browser",
-  "background_color": "#f5f3ed",
-  "theme_color": "#365642",
+  "background_color": "#F7F5F0",
+  "theme_color": "#A8462A",
   "icons": [
     {
       "src": "/icon-192.png",
