@@ -26,6 +26,7 @@ Canonical website: https://ashishmakwana.com/
 ## Blog
 - [Blog index](https://ashishmakwana.com/blog/)
 - [RSS feed](https://ashishmakwana.com/feed.xml)
+- [Amazon Ergo on Bedrock: What to Test Before Switching](https://ashishmakwana.com/blog/amazon-ergo-bedrock-saas-evaluation/): Evaluate Amazon Ergo on Bedrock for SaaS workflows: pricing, regional routing, tool reliability and a practical checklist before switching AI models.
 - [White-Label Mental Health Platforms: A 2026 Buyer’s Guide](https://ashishmakwana.com/blog/white-label-mental-health-platform/): Evaluate white-label mental health software by client workflow, security evidence, organizational reporting, data portability and build-versus-buy tradeoffs.
 
 ## Explore the website
