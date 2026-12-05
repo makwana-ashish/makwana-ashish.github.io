@@ -106,7 +106,7 @@ The alternative is a patchwork: a calendar app, a video tool, a form builder, a 
 
 This guide covers what these tools should do, privacy and security questions to raise during procurement, what organizations need, and how to test one before you buy.
 
-## Why Clinician Time Matters
+## Why clinician time matters
 
 
 Many psychologists have no room for new clients. The American Psychological Association ran its [2024 Practitioner Pulse Survey](https://www.apa.org/pubs/reports/practitioner/2024) in September 2024. Among the 853 respondents, all licensed in at least one U.S. state, 53% reported no openings for new patients. The survey’s completion rate was 3.1%; these results describe respondents, not every mental health provider. A third felt burned out.
@@ -117,7 +117,7 @@ These numbers do not measure the cost of scattered tools. My working view, as an
 
 Employers have their own reasons to care. The WHO and the International Labour Organization [estimate that depression and anxiety cost the world economy nearly US$1 trillion](https://www.who.int/news/item/28-09-2022-who-and-ilo-call-for-new-measures-to-tackle-mental-health-issues-at-work). They also estimate that 12 billion working days are lost each year (WHO/ILO, September 2022). Programs run by employers, schools and insurers are one answer, and they need the reporting features covered below.
 
-## The Client Journey a Platform Must Cover
+## The client journey a platform must cover
 
 
 Follow one client from first visit to ongoing care. Use the steps below to map your required workflow. A connected client record may span integrated services; check the handoffs rather than assuming every capability must be built into one vendor’s product.
@@ -134,7 +134,7 @@ Follow one client from first visit to ongoing care. Use the steps below to map y
 
 If a practice later adds group sessions or a self-paced course, a platform built only for one-to-one sessions sends it back to a patchwork of apps.
 
-## Reminders: What Hospital Studies Show
+## Reminders: what hospital studies show
 
 
 Check how reminders connect to the booking calendar and what information appears in email or SMS. Review client preferences and message content alongside the delivery workflow. The review cited here covers hospital appointments, not therapy. Hasvold and Wootton reviewed 29 studies of telephone, SMS and automated-call reminders for hospital appointments ([Journal of Telemedicine and Telecare, 2011](https://pmc.ncbi.nlm.nih.gov/articles/PMC3188816/)). All studies but one reported a benefit.
@@ -164,7 +164,7 @@ A “HIPAA compliant” badge is not a substitute for reviewing contracts, imple
 
 *This is a software procurement perspective, not legal or clinical advice. The linked guidance was reviewed on 5 December 2026.*
 
-## What Organizations Need Beyond a Solo Practice
+## What organizations need beyond a solo practice
 
 
 Employers, university counseling centers, nonprofits and health networks use the same core workflow. They just run it at a larger scale. Common extra requirements include:
@@ -178,7 +178,7 @@ Employers, university counseling centers, nonprofits and health networks use the
 
 A sponsor wants to know a program is used. Members need to trust that the sponsor cannot read what they say. Keep sponsor reporting separate from clinical notes and messages. Grouping alone does not guarantee anonymity: small cohorts, filters and repeated reports can reveal individuals. Ask how the vendor limits detail and who may access it.
 
-## Build or Buy a White-Label Platform?
+## Build or buy a white-label platform?
 
 
 | Decision area | Buy a white-label platform | Build your own |
@@ -191,7 +191,7 @@ A sponsor wants to know a program is used. Members need to trust that the sponso
 
 As an engineer who has [shipped SaaS products for startups and enterprises](/case-studies/), I find the first version is not the hard part. The hard part is keeping video, scheduling, payments, logs and mobile apps safe and up to date for years. One option is to start with a configurable platform and evaluate custom integrations after the workflow is proven. If you are scoping that kind of build, see [my approach to SaaS architecture and product engineering](/expertise/saas-architecture/).
 
-## A Checklist for Evaluating a Platform
+## A checklist for evaluating a platform
 
 
 Run a real workflow trial instead of comparing feature lists.
@@ -204,7 +204,7 @@ Run a real workflow trial instead of comparing feature lists.
 6. **Test roles and reporting** if several practitioners or a sponsor are involved.
 7. **Price it at your scale**, including per-practitioner fees, transaction fees, mobile apps and API access.
 
-## Choose the Platform That Removes the Most Work
+## Choose the platform that removes the most work
 
 
 Clinician time limits mental health care, and scattered tools add work around every session. A white-label mental health platform is worth it when it covers the whole client journey in one record. It should meet your local privacy rules and let you leave with your data. Start with a real trial, establish whether a BAA is required, and judge the platform by the work it removes.
@@ -244,10 +244,10 @@ Sponsor usage reporting should be separated from clinical notes and messages. As
 - [Cloud Infrastructure for SaaS: AWS & CI/CD](https://ashishmakwana.com/expertise/cloud-infrastructure/): Cloud infrastructure and delivery planning with Ashish Makwana: AWS, Docker, Kubernetes, CI/CD and clear operational ownership for SaaS product teams.
 - [Engineering Leadership: Technical Strategy & Team Ownership](https://ashishmakwana.com/expertise/engineering-leadership/): Ashish Makwana’s approach to engineering leadership: technical strategy, mentoring, hiring, cross-functional collaboration and practical product delivery.
 - [Selected work — Whitestork Software case studies](https://ashishmakwana.com/case-studies/): Explore selected Whitestork Software products across AI travel, sports booking, wellness and commerce, with product context and links to the company case studies.
-- [Negotio AI: Travel Planning & Booking Workflows](https://ashishmakwana.com/case-studies/negotio-ai/): A product overview of Negotio AI from Whitestork Software: automated bookings, itinerary building and personalised travel recommendations.
-- [PlayPal: Sports Facility Booking & Venue Management](https://ashishmakwana.com/case-studies/playpal/): A product overview of PlayPal from Whitestork Software: sports facility booking, real-time availability, venue management and an in-app community.
+- [Negotio AI: Travel Planning & Booking Workflows](https://ashishmakwana.com/case-studies/negotio-ai/): Negotio AI combines AI-assisted travel enquiries, hotel-rate negotiation, booking workflows and itinerary planning at Whitestork Software.
+- [PlayPal: Sports Facility Booking & Venue Management](https://ashishmakwana.com/case-studies/playpal/): PlayPal connects sports facility booking, real-time availability, venue management and community in a mobile platform.
 - [BreathState: Breathwork Apps for Mobile & Apple Watch](https://ashishmakwana.com/case-studies/breathstate/): Explore BreathState, a Whitestork Software portfolio product for guided breathwork, mood check-ins and progress tracking across mobile and Apple Watch.
-- [Pixies Garden: Shopify & Marketplace Commerce](https://ashishmakwana.com/case-studies/pixies-garden/): Explore the Pixies Garden company portfolio summary: e-commerce growth across Shopify, Amazon and Walmart with SEO, advertising, automation and reporting.
+- [Pixies Garden: Shopify & Marketplace Commerce](https://ashishmakwana.com/case-studies/pixies-garden/): Pixies Garden connects Shopify, Amazon and Walmart commerce with SEO, advertising, workflow automation and reporting.
 - [Engineering Guides: SaaS Architecture & Static Publishing](https://ashishmakwana.com/guides/): Practical field guides for planning a SaaS platform and publishing with Next.js. Worked examples, decision tables, AI boundaries and release checklists.
 - [SaaS Architecture Planning: Tenancy, AI & Launch Readiness](https://ashishmakwana.com/guides/saas-architecture-planning/): Plan a SaaS platform with tenant isolation, AI access boundaries, cost controls and a testable first release. Includes decision tables and a worked example.
 - [Next.js Static Publishing: GitHub Pages, SEO & AI Discovery](https://ashishmakwana.com/guides/static-publishing/): Build a reliable Next.js publishing workflow for GitHub Pages: route generation, metadata, AI discovery, release checks, deployment boundaries and rollback.
@@ -294,8 +294,8 @@ My focus is on making technical decisions useful to the people building and usin
 I hold a B.Sc. in Information Technology from Shree Swami Vivekananda College. You can find my professional background on LinkedIn and my public engineering activity on GitHub.
 
 
-## Earlier products in my public portfolio
-My public GitHub profile lists the following earlier work.
+## Earlier product experience
+My earlier work spans collaboration tools, live engagement, commerce and audio experiences.
 - Superflow at Velt: review and approval tooling.
 - Fanblast: live engagement features for polls, voting and rewards.
 - PosBill: point-of-sale services and CRM integration.
@@ -303,17 +303,17 @@ My public GitHub profile lists the following earlier work.
 - Slotino: backend APIs for game progression and leaderboards.
 
 ## Working across disciplines
-My GitHub profile describes leading teams of 6–10 across backend, frontend, QA and design.
+I have led teams of 6–10 across backend, frontend, QA and design, connecting technical decisions with implementation and delivery.
 
 
-Source: [Ashish Makwana: public engineering profile](https://github.com/makwana-ashish)
+
 
 
 ## Related pages
 - [Explore my expertise](https://ashishmakwana.com/expertise/): SaaS, cloud, AI and engineering leadership.
 - [Read the engineering notebook](https://ashishmakwana.com/blog/): Notes on software, systems and useful technical decisions.
 - [View my professional background](https://www.linkedin.com/in/ashishhmakwana/): Roles and career history on LinkedIn.
-- [Explore my public engineering profile](https://github.com/makwana-ashish): Repositories and public activity on GitHub.
+- [Find me on GitHub](https://github.com/makwana-ashish): Repositories and public activity on GitHub.
 
 Canonical URL: https://ashishmakwana.com/work-with-me/
 
@@ -370,7 +370,7 @@ This is Ashish’s personal professional website. Product development enquiries 
 
 ## Related pages
 - [Send a project enquiry](https://ashishmakwana.com/contact/): Email and professional contact details.
-- [Explore relevant work](https://ashishmakwana.com/case-studies/): Selected Whitestork Software product summaries.
+- [Explore relevant work](https://ashishmakwana.com/case-studies/): Selected products and engagements at Whitestork Software.
 - [Understand the expertise](https://ashishmakwana.com/expertise/): The systems and leadership topics I work on.
 
 Canonical URL: https://ashishmakwana.com/contact/
@@ -406,7 +406,7 @@ Yes. Describe the intended users and the problem you want to solve. A finished s
 ## Related pages
 - [Email Ashish](mailto:ashishmkwn43@gmail.com): ashishmkwn43@gmail.com
 - [Connect on LinkedIn](https://www.linkedin.com/in/ashishhmakwana/): Professional background and conversations.
-- [GitHub](https://github.com/makwana-ashish): Public engineering profile.
+- [GitHub](https://github.com/makwana-ashish): Code and engineering activity.
 - [Whitestork Software](https://www.whitestorksoft.com/): Company services and product case studies.
 
 Canonical URL: https://ashishmakwana.com/expertise/
@@ -474,7 +474,7 @@ A useful planning artifact is a small set of user journeys plus a tenant-and-per
 - [Plan a SaaS architecture](https://ashishmakwana.com/guides/saas-architecture-planning/): Map users, tenant boundaries and the decisions to record.
 - [Architecture decision template](https://ashishmakwana.com/resources/architecture-decision-template/): Capture alternatives, consequences and a review trigger.
 - [All expertise](https://ashishmakwana.com/expertise/): Architecture, AI, cloud and leadership.
-- [Explore PlayPal](https://ashishmakwana.com/case-studies/playpal/): Company-reported context for a sports booking and availability platform.
+- [Explore PlayPal](https://ashishmakwana.com/case-studies/playpal/): Sports booking, real-time availability and venue management.
 
 Canonical URL: https://ashishmakwana.com/expertise/ai-integration/
 
@@ -615,10 +615,10 @@ Canonical URL: https://ashishmakwana.com/case-studies/
 Explore selected Whitestork Software products across AI travel, sports booking, wellness and commerce, with product context and links to the company case studies.
 
 ## Overview
-Explore four products from the Whitestork Software portfolio: AI travel planning, sports booking, guided breathwork and connected commerce. These are company project summaries, with links to the original case studies.
+Explore selected work at Whitestork Software across AI travel workflows, sports booking, guided breathwork and connected commerce.
 
-## Read the work in context
-Ashish is Co-Founder and CTO of Whitestork Software. The pages below describe company work and connect each product to relevant engineering topics. For project delivery details and company-reported outcomes, follow the original case study linked on each page.
+## Products across industries
+At Whitestork Software, our work connects product design, engineering and operations. Explore the product challenges, capabilities and technology behind each engagement.
 
 
 
@@ -634,7 +634,7 @@ Canonical URL: https://ashishmakwana.com/case-studies/negotio-ai/
 
 # Negotio AI: Travel Planning & Booking Workflows
 
-A product overview of Negotio AI from Whitestork Software: automated bookings, itinerary building and personalised travel recommendations.
+Negotio AI combines AI-assisted travel enquiries, hotel-rate negotiation, booking workflows and itinerary planning at Whitestork Software.
 
 ## Overview
 Negotio AI is an AI travel management platform for automated bookings, itinerary building and personalised recommendations. It brings travel planning activities into a connected product experience.
@@ -643,24 +643,24 @@ Negotio AI is an AI travel management platform for automated bookings, itinerary
 Travel planning can involve separate booking searches, itinerary changes and recommendations. Negotio AI addresses that product space by connecting planning and booking workflows.
 
 
-## Context from my public portfolio
-My public portfolio identifies Negotio AI as a Whitestork-owned product for travel enquiries and hotel-rate negotiation over WhatsApp and email.
+## Travel enquiries and hotel negotiation
+Negotio AI is a Whitestork-owned travel product that handles travel enquiries and hotel-rate negotiation over WhatsApp and email.
 
 
-## The workflow Whitestork describes
-Whitestork’s case study describes travel agents comparing booking options across disconnected tools and creating itineraries manually. The company presents Negotio AI as a way to bring inventory, recommendations and booking into one workflow.
+## Connecting the travel workflow
+Travel agents compare booking options across disconnected tools and create itineraries manually. Negotio AI brings inventory, recommendations and booking into a connected travel workflow.
 
-Its published stack includes Next.js, FastAPI, OpenAI, PostgreSQL, Redis and AWS. These are company-reported technologies; this summary does not establish Ashish’s individual implementation responsibilities.
+The technology stack includes Next.js, FastAPI, OpenAI, PostgreSQL, Redis and AWS.
 
 
-## Capabilities in the company portfolio
-The existing Whitestork portfolio describes the following scope.
+## Product capabilities
+Core capabilities include:
 - Automated travel booking workflows.
 - Itinerary building.
 - Personalised recommendations.
 
-## What engineering questions does this product raise?
-For an AI travel product, useful design questions include how user preferences are represented, when booking information is checked and where the user confirms a consequential action. These are general design considerations, not a description of Negotio AI’s internal implementation.
+## Engineering focus
+For an AI travel product, useful design questions include how user preferences are represented, when booking information is checked and where the user confirms a consequential action. The architectural focus is clear boundaries between recommendations, current booking information and actions that require user approval.
 
 
 Source: [Whitestork Software: Negotio AI case study](https://whitestorksoft.com/case-studies/negotio-ai/)
@@ -668,16 +668,15 @@ Source: [Whitestork Software: Negotio AI case study](https://whitestorksoft.com/
 
 ## Related pages
 - [Explore AI integration](https://ashishmakwana.com/expertise/ai-integration/): Explore the approach to connected engineering questions.
-- [All selected work](https://ashishmakwana.com/case-studies/): Browse the company portfolio summaries.
+- [All selected work](https://ashishmakwana.com/case-studies/): Explore more products and engagements.
 - [Discuss a similar product](https://ashishmakwana.com/work-with-me/): Start with your users, constraints and product goal.
-- [Public project profile](https://github.com/makwana-ashish): Source for the additional portfolio context above.
 - [Plan a related product](https://ashishmakwana.com/guides/saas-architecture-planning/): Use a separate illustrative framework to review boundaries and launch decisions.
 
 Canonical URL: https://ashishmakwana.com/case-studies/playpal/
 
 # PlayPal: Sports Facility Booking & Venue Management
 
-A product overview of PlayPal from Whitestork Software: sports facility booking, real-time availability, venue management and an in-app community.
+PlayPal connects sports facility booking, real-time availability, venue management and community in a mobile platform.
 
 ## Overview
 PlayPal is a sports facility booking platform that connects real-time availability, venue management and an in-app community. It brings the player and venue sides of booking into one product.
@@ -687,18 +686,18 @@ A sports booking product needs to help players find a suitable place to play whi
 
 
 ## Stack and workflow context
-My public portfolio lists React Native, Node.js, PostgreSQL and Stripe for PlayPal.
+PlayPal brings together a React Native mobile experience, Node.js services, PostgreSQL and Stripe to support sports facility booking and payments.
 
 
-## Capabilities in the company portfolio
-The existing Whitestork portfolio describes the following scope.
+## Product capabilities
+Core capabilities include:
 - Sports facility booking.
 - Real-time availability.
 - Venue management.
 - In-app community.
 
-## What engineering questions does this product raise?
-Booking systems invite questions about concurrent reservations, changing availability and the relationship between venue staff and player permissions. Those are general architectural concerns; this page does not assert how PlayPal implements them.
+## Engineering focus
+Booking systems invite questions about concurrent reservations, changing availability and the relationship between venue staff and player permissions. A booking architecture needs clear reservation states and access rules for both players and venue staff.
 
 
 Source: [Whitestork Software: PlayPal case study](https://whitestorksoft.com/case-studies/playpal/)
@@ -706,9 +705,8 @@ Source: [Whitestork Software: PlayPal case study](https://whitestorksoft.com/cas
 
 ## Related pages
 - [Explore SaaS architecture](https://ashishmakwana.com/expertise/saas-architecture/): Explore the approach to connected engineering questions.
-- [All selected work](https://ashishmakwana.com/case-studies/): Browse the company portfolio summaries.
+- [All selected work](https://ashishmakwana.com/case-studies/): Explore more products and engagements.
 - [Discuss a similar product](https://ashishmakwana.com/work-with-me/): Start with your users, constraints and product goal.
-- [Public project profile](https://github.com/makwana-ashish): Source for the additional portfolio context above.
 - [Plan a related product](https://ashishmakwana.com/guides/saas-architecture-planning/): Use a separate illustrative framework to review boundaries and launch decisions.
 
 Canonical URL: https://ashishmakwana.com/case-studies/breathstate/
@@ -718,27 +716,27 @@ Canonical URL: https://ashishmakwana.com/case-studies/breathstate/
 Explore BreathState, a Whitestork Software portfolio product for guided breathwork, mood check-ins and progress tracking across mobile and Apple Watch.
 
 ## Overview
-BreathState is a guided breathwork app for iOS, Android and Apple Watch. Its described capabilities include mood check-ins, progress tracking and a Firebase backend.
+BreathState is a guided breathwork app for iOS, Android and Apple Watch. It combines mood check-ins and progress tracking with a Firebase backend.
 
 ## Product context
 A guided wellness experience needs to fit the context in which someone uses it. BreathState spans mobile and watch experiences, connecting guided sessions with check-ins and progress.
 
 
 ## A product across phone and watch
-Whitestork describes a mobile and wearable experience that combines guided breathing, check-ins and progress with app services and subscription foundations. Its published stack includes Flutter, Firebase, push notifications and Apple Watch support.
+BreathState combines guided breathing, check-ins and progress across mobile and wearable experiences, with app services and subscription foundations. The stack includes Flutter, Firebase, push notifications and Apple Watch support.
 
-The company’s feature overview also describes custom breathing routines and session controls. These product capabilities help explain the scope of the work; they are not evidence of clinical effectiveness.
+Custom breathing routines and session controls let users shape a session around their preferences.
 
 
-## Capabilities in the company portfolio
-The existing Whitestork portfolio describes the following scope.
+## Product capabilities
+Core capabilities include:
 - Guided breathwork sessions.
 - Mood check-ins and progress tracking.
 - iOS, Android and Apple Watch experiences.
 - Firebase backend.
 
-## What engineering questions does this product raise?
-Cross-device wellness products raise questions about continuity between devices, permissions for personal information and maintaining a clear user experience. These are general product considerations, not verified implementation details or health outcome claims.
+## Engineering focus
+Cross-device wellness products raise questions about continuity between devices, permissions for personal information and maintaining a clear user experience. These concerns shape how a cross-device wellness experience is planned and reviewed.
 
 
 Source: [Whitestork Software: BreathState case study](https://whitestorksoft.com/case-studies/breathstate/)
@@ -746,7 +744,7 @@ Source: [Whitestork Software: BreathState case study](https://whitestorksoft.com
 
 ## Related pages
 - [Explore cloud infrastructure](https://ashishmakwana.com/expertise/cloud-infrastructure/): Explore the approach to connected engineering questions.
-- [All selected work](https://ashishmakwana.com/case-studies/): Browse the company portfolio summaries.
+- [All selected work](https://ashishmakwana.com/case-studies/): Explore more products and engagements.
 - [Discuss a similar product](https://ashishmakwana.com/work-with-me/): Start with your users, constraints and product goal.
 - [Plan a related product](https://ashishmakwana.com/guides/saas-architecture-planning/): Use a separate illustrative framework to review boundaries and launch decisions.
 
@@ -754,28 +752,28 @@ Canonical URL: https://ashishmakwana.com/case-studies/pixies-garden/
 
 # Pixies Garden: Shopify & Marketplace Commerce
 
-Explore the Pixies Garden company portfolio summary: e-commerce growth across Shopify, Amazon and Walmart with SEO, advertising, automation and reporting.
+Pixies Garden connects Shopify, Amazon and Walmart commerce with SEO, advertising, workflow automation and reporting.
 
 ## Overview
-The Pixies Garden work described by Whitestork Software connects e-commerce growth across Shopify, Amazon and Walmart, bringing together SEO, advertising, automation and reporting.
+The Pixies Garden engagement at Whitestork Software connects e-commerce operations across Shopify, Amazon and Walmart with SEO, advertising, automation and reporting.
 
 ## Product context
-Commerce teams work across storefronts, marketplaces and marketing channels. This project summary focuses on the company’s described work connecting those activities into a growth system.
+Commerce teams work across storefronts, marketplaces and marketing channels. The engagement brings storefronts, marketplaces and marketing activity into a connected commerce workflow.
 
 
 ## Channels and operating context
-My public portfolio connects Shopify, Amazon and Walmart with Google and Meta advertising for this work.
+The Pixies Garden engagement connects Shopify, Amazon and Walmart sales channels with Google and Meta advertising.
 
 
-## Capabilities in the company portfolio
-The existing Whitestork portfolio describes the following scope.
+## Product capabilities
+Core capabilities include:
 - Shopify, Amazon and Walmart channels.
 - SEO and paid advertising.
 - Workflow automation.
 - Connected reporting.
 
-## What engineering questions does this product raise?
-Multi-channel commerce raises questions about data consistency, reporting definitions and ownership of automated changes. These are general integration considerations; no revenue lift, attribution model or internal architecture is claimed here.
+## Engineering focus
+Multi-channel commerce raises questions about data consistency, reporting definitions and ownership of automated changes. Clear reporting definitions and ownership of automated changes help teams coordinate across channels.
 
 
 Source: [Whitestork Software: Pixies Garden case study](https://whitestorksoft.com/case-studies/pixies-garden/)
@@ -783,9 +781,8 @@ Source: [Whitestork Software: Pixies Garden case study](https://whitestorksoft.c
 
 ## Related pages
 - [Explore SaaS architecture](https://ashishmakwana.com/expertise/saas-architecture/): Explore the approach to connected engineering questions.
-- [All selected work](https://ashishmakwana.com/case-studies/): Browse the company portfolio summaries.
+- [All selected work](https://ashishmakwana.com/case-studies/): Explore more products and engagements.
 - [Discuss a similar product](https://ashishmakwana.com/work-with-me/): Start with your users, constraints and product goal.
-- [Public project profile](https://github.com/makwana-ashish): Source for the additional portfolio context above.
 - [Plan a related product](https://ashishmakwana.com/guides/saas-architecture-planning/): Use a separate illustrative framework to review boundaries and launch decisions.
 
 Canonical URL: https://ashishmakwana.com/guides/
