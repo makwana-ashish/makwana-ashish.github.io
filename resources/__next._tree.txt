@@ -1,4 +1,4 @@
-:HL["/_next/static/chunks/0shi6y3n9ef35.css","style"]
+:HL["/_next/static/chunks/1q5m9pvwvuq0j.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"path","t":"c","k":"resources","s":["blog"]},"h":131168,"c":"$Q2"}]]
-0:{"b":"sQqSEc8_Dypm4aSrarjks","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"wNJ8EtBiV2Ul70Ni9hMUK","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
