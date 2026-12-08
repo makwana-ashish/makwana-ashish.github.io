@@ -1,5 +1,4 @@
 User-Agent: *
 Allow: /
 
-Host: https://ashishmakwana.com
 Sitemap: https://ashishmakwana.com/sitemap.xml
