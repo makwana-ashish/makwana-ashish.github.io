@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="1120" viewBox="0 0 640 1120" role="img" aria-labelledby="title desc" font-family="Arial, Helvetica, sans-serif">
+<title id="title">How an MCP request reaches your SaaS</title>
+<desc id="desc">An AI application sends a request to a fresh MCP server instance. Authentication middleware verifies the token; the tool checks tenant membership and project access before calling the service layer and tenant-scoped database. Redacted audit records capture each outcome.</desc>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#A8462A"/></marker></defs>
+<rect width="640" height="1120" rx="12" fill="#F7F5F0"/>
+<g fill="#17191E" font-size="32" font-weight="700"><text x="32" y="50">One request. Clear boundaries.</text></g>
+<g stroke="#CBC4B6" stroke-width="2" fill="#EFEBE3">
+<rect x="24" y="92" width="592" height="136" rx="12"/>
+<rect x="24" y="304" width="592" height="174" rx="12" stroke="#A8462A"/>
+<rect x="24" y="556" width="592" height="136" rx="12"/>
+<rect x="24" y="770" width="592" height="136" rx="12"/>
+<rect x="24" y="986" width="592" height="110" rx="12"/>
+</g>
+<g fill="#17191E" font-size="32" font-weight="700">
+<text x="48" y="136">1. AI app + MCP client</text>
+<text x="48" y="348">2. Your MCP boundary</text>
+<text x="48" y="600">3. Existing service layer</text>
+<text x="48" y="814">4. Tenant-scoped data</text>
+<text x="48" y="1028">Audit each tool call</text>
+</g>
+<g fill="#3D424A" font-size="28">
+<text x="48" y="180">A user asks for a task</text>
+<text x="48" y="392">Verify the OAuth token</text>
+<text x="48" y="432">Check tenant + project access</text>
+<text x="48" y="644">Apply business rules and scopes</text>
+<text x="48" y="858">Read only the authorized records</text>
+<text x="48" y="1070">Record outcome, exclude secrets</text>
+</g>
+<g stroke="#A8462A" stroke-width="3" fill="none" marker-end="url(#arrow)">
+<path d="M580 234V292"/><path d="M580 484V544"/><path d="M580 698V758"/><path d="M580 912V974"/>
+</g>
+<g fill="#8C3820" font-size="24"><text x="40" y="268">Streamable HTTP + bearer token</text><text x="40" y="518">Fresh server instance per request</text><text x="40" y="732">User, tenant and project context</text><text x="40" y="948">Redacted result and timing</text></g>
+</svg>

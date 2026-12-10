@@ -2,13 +2,13 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url>
 <loc>https://ashishmakwana.com/</loc>
-<lastmod>2026-12-08</lastmod>
+<lastmod>2026-12-09</lastmod>
 <changefreq>monthly</changefreq>
 <priority>1</priority>
 </url>
 <url>
 <loc>https://ashishmakwana.com/blog/</loc>
-<lastmod>2026-12-08</lastmod>
+<lastmod>2026-12-09</lastmod>
 <changefreq>weekly</changefreq>
 <priority>0.8</priority>
 </url>
@@ -133,8 +133,14 @@
 <priority>0.8</priority>
 </url>
 <url>
+<loc>https://ashishmakwana.com/blog/mcp-server-for-saas/</loc>
+<lastmod>2026-12-09</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
 <loc>https://ashishmakwana.com/blog/amazon-ergo-bedrock-saas-evaluation/</loc>
-<lastmod>2026-12-05</lastmod>
+<lastmod>2026-12-09</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>
